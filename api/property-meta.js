@@ -159,7 +159,7 @@ export default async function handler(req, res) {
           primaryImageOfPage: ogImageUrl,
           isPartOf: {
             '@type': 'WebSite',
-            name: 'USAHUDhomes.com',
+            name: 'HUD Home Buyer Agency Network. USAHUDhomes.com',
             url: 'https://www.usahudhomes.com/'
           },
           breadcrumb: {
@@ -231,7 +231,7 @@ export default async function handler(req, res) {
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="${propertyUrl}">
-    <meta property="og:site_name" content="USAHUDhomes.com">
+    <meta property="og:site_name" content="HUD Home Buyer Agency Network. USAHUDhomes.com">
     <meta property="og:title" content="${propertyTitle}">
     <meta property="og:description" content="${propertyDescription}">
     <meta property="og:image" content="${ogImageUrl}">

@@ -57,7 +57,7 @@ function headTags({ title, description, canonicalUrl, image, jsonLd, extra = '' 
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
     <link rel="canonical" href="${canonicalUrl}">${extra}
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="USAHUDhomes.com">
+    <meta property="og:site_name" content="HUD Home Buyer Agency Network. USAHUDhomes.com">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="${canonicalUrl}">
     <meta property="og:title" content="${escapeHtml(title)}">

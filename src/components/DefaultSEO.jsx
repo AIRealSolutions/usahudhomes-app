@@ -55,7 +55,7 @@ export default function DefaultSEO() {
       />
       <link rel="canonical" href={url} />
       <meta property="og:type" content="website" />
-      <meta property="og:site_name" content="USAHUDhomes.com" />
+      <meta property="og:site_name" content="HUD Home Buyer Agency Network. USAHUDhomes.com" />
       <meta property="og:locale" content="en_US" />
       <meta property="og:url" content={url} />
       <meta property="og:title" content={title} />

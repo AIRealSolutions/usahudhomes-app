@@ -78,7 +78,7 @@ export default async function handler(req, res) {
           name: title,
           description,
           primaryImageOfPage: thumb,
-          isPartOf: { '@type': 'WebSite', name: 'USAHUDhomes.com', url: `${SITE_URL}/` }
+          isPartOf: { '@type': 'WebSite', name: 'HUD Home Buyer Agency Network. USAHUDhomes.com', url: `${SITE_URL}/` }
         }
       ]
     }).replace(/</g, '\\u003c')
@@ -91,7 +91,7 @@ export default async function handler(req, res) {
     <script type="application/ld+json">${structured}</script>
     <meta property="og:type" content="video.other">
     <meta property="og:url" content="${page}">
-    <meta property="og:site_name" content="USAHUDhomes.com">
+    <meta property="og:site_name" content="HUD Home Buyer Agency Network. USAHUDhomes.com">
     <meta property="og:title" content="${esc(title)}">
     <meta property="og:description" content="${esc(description.slice(0, 300))}">
     <meta property="og:image" content="${thumb}">
