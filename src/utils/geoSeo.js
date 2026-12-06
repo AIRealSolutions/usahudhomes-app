@@ -90,6 +90,23 @@ function easternDate(options, now) {
   return now.toLocaleDateString('en-US', { timeZone: 'America/New_York', ...options })
 }
 
+// Google cuts titles off at roughly 60 characters on phones, so use the
+// longest version that still fits. Google already shows the site name above
+// the title, so the brand is the first thing to go.
+const TITLE_MAX = 60
+
+function geoTitle({ count, place, stateCode, cityName, monthYear }) {
+  const lead = count ? `${count.toLocaleString('en-US')} HUD Homes for Sale` : 'HUD Homes for Sale'
+  const shortPlace = cityName ? `${cityName}, ${stateCode}` : stateCode
+  const candidates = [
+    `${lead} in ${place} (${monthYear}) | USAHUDhomes`,
+    `${lead} in ${place} (${monthYear})`,
+    `${lead} in ${place}`,
+    `${lead} in ${shortPlace} (${monthYear})`
+  ]
+  return candidates.find(t => t.length <= TITLE_MAX) || candidates[candidates.length - 1]
+}
+
 /**
  * Build everything a geo landing page needs for search engines.
  *
@@ -123,9 +140,7 @@ export function buildGeoSeo({ state, stateListings, citySlug = '', showPriceStat
   const canonicalPath = city ? `/hud-homes/${slug}/${city.slug}` : `/hud-homes/${slug}`
   const canonicalUrl = `${SITE_URL}${canonicalPath}`
 
-  const title = count
-    ? `${count.toLocaleString('en-US')} HUD Homes for Sale in ${place} – ${monthYear} | USAHUDhomes`
-    : `HUD Homes for Sale in ${place} – ${monthYear} | USAHUDhomes`
+  const title = geoTitle({ count, place, stateCode: state.code, cityName: city?.name, monthYear })
 
   let description
   if (!count) {
