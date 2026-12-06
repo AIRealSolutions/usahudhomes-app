@@ -122,7 +122,7 @@ export default function HudHomesLanding() {
         <meta name="geo.region" content={`US-${stateInfo.code}`} />
         <meta name="geo.placename" content={cityName || stateInfo.name} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="HUD Home Buyer Agency Network. USAHUDhomes.com" />
+        <meta property="og:site_name" content="USAHUDhomes Buyer Agency Network" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:url" content={seo.canonicalUrl} />
         <meta property="og:title" content={seo.title} />

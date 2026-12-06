@@ -11,7 +11,7 @@ function SEOHead({
   url,
   image,
   type = 'website',
-  siteName = 'HUD Home Buyer Agency Network. USAHUDhomes.com',
+  siteName = 'USAHUDhomes Buyer Agency Network',
   twitterHandle = '@usahudhomes',
   keywords,
   author = 'USAHUDhomes.com',

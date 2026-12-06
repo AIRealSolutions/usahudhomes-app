@@ -33,7 +33,7 @@ export default function HudHomesStates() {
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <link rel="canonical" href={seo.canonicalUrl} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="HUD Home Buyer Agency Network. USAHUDhomes.com" />
+        <meta property="og:site_name" content="USAHUDhomes Buyer Agency Network" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:url" content={seo.canonicalUrl} />
         <meta property="og:title" content={seo.title} />
