@@ -28,6 +28,7 @@
  */
 
 import { createClient } from '@supabase/supabase-js'
+import { handleDeedResearch } from './_deed-research.js'
 
 // ─── Supabase ─────────────────────────────────────────────────────────────────
 function getSupabase() {
@@ -767,6 +768,7 @@ export default async function handler(req, res) {
     if (!(await requireAdmin(req, res))) return
     switch (action) {
       case 'accepted-offers-sync': return await handleAcceptedOffersSync(req, res, 'admin')
+      case 'deed-research':     return await handleDeedResearch(req, res)
       case 'scrape':            return await handleScrape(req, res)
       case 'scrape-and-import': return await handleScrapeAndImport(req, res)
       case 'import':            return await handleImport(req, res)

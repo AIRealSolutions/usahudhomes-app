@@ -51,6 +51,7 @@ import {
 const AdminControlPanel   = lazy(() => import('./admin/AdminControlPanel'))
 const PropertyAdmin       = lazy(() => import('./admin/PropertyAdmin'))
 const HUDScrapeManager    = lazy(() => import('./admin/HUDScrapeManager'))
+const DeedResearch = lazy(() => import('./admin/DeedResearch'))
 const PropertySearchTab   = lazy(() => import('./admin/PropertySearchTab'))
 const LeadAdmin           = lazy(() => import('./admin/LeadsHub'))
 const InviteClientsPanel  = lazy(() => import('./invites/InviteClientsPanel'))
@@ -89,6 +90,7 @@ const NAV = [
     items: [
       { id: 'property-manage',  label: 'Manage Listings',   icon: Home,          color: 'text-blue-500' },
       { id: 'hud-scraper',      label: 'HUD Scraper',       icon: Database,      color: 'text-blue-700', badge: 'LIVE' },
+      { id: 'deed-research', label: 'HUD Deed Research', icon: Search, color: 'text-teal-600', badge: 'NEW' },
       { id: 'property-search',  label: 'Property Search',   icon: Search,        color: 'text-gray-500' },
       { id: 'accepted-offers',  label: 'Accepted Offers',   icon: Gavel,         color: 'text-amber-600', badge: 'NEW' },
       { id: 'purge-contracts',  label: 'Purge Under Contract', icon: Trash2,     color: 'text-red-500' },
@@ -141,6 +143,7 @@ const COMPONENT_MAP = {
   'property-manage':   PropertyAdmin,
   'hud-scraper':       HUDScrapeManager,
   'property-search':   PropertySearchTab,
+  'deed-research': DeedResearch,
   'leads':             LeadAdmin, // LeadManagement — queries leads table
   'customers':         LeadAdmin, // legacy tab id — Customers is a tab on Leads
   'referrals':         LeadAdmin, // legacy tab id — Referrals merged into Leads
